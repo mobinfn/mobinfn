@@ -8,6 +8,9 @@
 Tehran, Iran · تهران، ایران
 
 [![GitHub](https://img.shields.io/badge/GitHub-mobinfn-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mobinfn)
+[![Telegram](https://img.shields.io/badge/Telegram-mobinfn-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mobinfn)
+[![X](https://img.shields.io/badge/X-paatpostchi-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/paatpostchi)
+[![Email](https://img.shields.io/badge/Email-mobinfatholahi%40aol.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mobinfatholahi@aol.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=mobinfn&style=for-the-badge&color=0e75b6)
 
 </div>
