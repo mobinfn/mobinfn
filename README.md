@@ -1,4 +1,4 @@
-<p align="center"><img src="halloween-banner.gif" alt="Halloween banner" width="100%"></p>
+<p align="center"><img src="github-background.jpg" alt="Network configuration background" width="100%"></p>
 
 <div align="center">
 
