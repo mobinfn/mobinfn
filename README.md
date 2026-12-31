@@ -68,7 +68,7 @@ A complete hotel-operations platform designed in Figma (226 screens, fully wired
 
 ---
 
-<p align="center"><img src="persian-estedad.svg" alt="بخش فارسی پروفایل مبین فتح‌الهی با فونت استعداد" width="100%"></p>
+<p align="center"><img src="persian-estedad.png" alt="بخش فارسی پروفایل مبین فتح‌الهی با فونت استعداد" width="100%"></p>
 
 ---
 
